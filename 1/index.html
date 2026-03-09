@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>🌷site🌷</title>
+
+<style>
+
+body{
+margin:0;
+height:100vh;
+font-family:sans-serif;
+background:linear-gradient(135deg,#ff4e9b,#ffc0cb);
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+overflow:hidden;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+width:430px;
+box-shadow:0 10px 40px rgba(0,0,0,0.2);
+animation:open 1s ease;
+}
+
+h1{
+color:#ff2e7a;
+font-size:38px;
+}
+
+p{
+font-size:17px;
+line-height:1.6;
+}
+
+@keyframes open{
+from{transform:scale(0)}
+to{transform:scale(1)}
+}
+
+.tulip{
+position:absolute;
+font-size:28px;
+animation:fly 3s linear forwards;
+pointer-events:none;
+}
+
+@keyframes fly{
+0%{
+transform:translateY(0) scale(1);
+opacity:1;
+}
+100%{
+transform:translateY(-150px) scale(1.5);
+opacity:0;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🌸 8-Mart Muborak 🌸</h1>
+
+<p>
+Aziz <b>Shodiyona</b>!  
+Sizni 8-mart — Xalqaro xotin-qizlar kuni bilan chin qalbimdan tabriklayman🌷 <br> (Kech Bolsaham😅)
+</p>
+
+<p>
+Doimo kulib yuring, hayotingiz quvonch va baxtga to‘lsin.  
+Orzularingiz amalga oshsin!
+</p>
+
+<p>
+Sizga sog‘liq, omad, chiroyli kunlar va cheksiz ilhom tilayman.  
+Bayramingiz muborak bo‘lsin! 💐
+</p>
+
+
+<p style="font-size:14px;color:gray">
+click any space🌷
+</p>
+
+</div>
+
+<script>
+
+document.addEventListener("click",function(e){
+
+let tulip=document.createElement("div");
+tulip.className="tulip";
+tulip.innerHTML="🌷";
+
+tulip.style.left=e.clientX+"px";
+tulip.style.top=e.clientY+"px";
+
+document.body.appendChild(tulip);
+
+setTimeout(()=>{
+tulip.remove();
+},3000);
+
+});
+
+</script>
+
+</body>
+</html>
+
